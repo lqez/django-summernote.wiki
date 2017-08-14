@@ -34,16 +34,17 @@ $ pyenv install 3.5.3
 $ pyenv install 3.6.2
 ```
 
-We can also the specific version
-```
-$ pyenv global 3.6.2
-```
-
 ## Virtual Environment
+Activate your virtual environment:
 
 ```
 $ python3.6 -m venv venv
 $ source venv/bin/activate
+```
+
+Multiple Python versions are set to global:
+```
+(venv) $ pyenv global 3.6.2 3.5.3 3.4.6 2.7.13
 ```
 
 # django-summernote Build and Test
