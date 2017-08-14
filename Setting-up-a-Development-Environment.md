@@ -48,7 +48,7 @@ $ source venv/bin/activate
 
 # django-summernote Build and Test
 ## Clone github project
-You have to clone your own project after forking original **django-summernote** project.
+You have to fork original **django-summernote** project. You may clone your own project:
 
 ```
 git clone https://github.com/YOUR_ACCOUNT/django-summernote.git
@@ -103,4 +103,4 @@ After cloning the project, you can install **django-summernote** package for the
 (venv) $ python setup.py install -f
 ``` 
 
-# PR request
+# Pull Requests
