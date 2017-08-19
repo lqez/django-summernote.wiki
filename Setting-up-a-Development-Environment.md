@@ -46,6 +46,38 @@ You may also check the list of available Python versions:
 $ pyenv install —list
 ```
 
+# Virtual Environment
+
+## Create Virtual Environment
+The following command will create a virtual environment with Python 3.6.2:
+
+```
+$ pyenv virtualenv 3.6.2 venv-3.6.2
+```
+
+If you omit the version, it will create virtual environment with the Python version of the current shell.
+ 
+## Use Virtual Environment
+You can use virtual environment by specifying the name of the virtual environment name:
+
+```
+$ pyenv shell venv-3.6.2
+```
+ 
+## Virtual Environment List
+You can see the the virtual environment list:
+
+```
+$ pyenv virtualenvs
+```
+
+## Delete Virtual Environment
+You can delete virtual environment by specifying the name of the virtual environment name:
+
+```
+$ pyenv uninstall venv-3.6.2
+```
+
 # django-summernote Build and Test
 ## Clone github project
 You have to fork original **django-summernote** project. You may clone your own project:
