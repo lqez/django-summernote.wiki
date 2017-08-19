@@ -34,6 +34,12 @@ $ pyenv install 3.5.3
 $ pyenv install 3.6.2
 ```
 
+You may check the list of available Python versions:
+
+```
+$ pyenv install —list
+```
+
 ## Virtual Environment
 Activate your virtual environment:
 
