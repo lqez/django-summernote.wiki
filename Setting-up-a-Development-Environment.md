@@ -29,7 +29,7 @@ $ sudo apt-get install build-essential libreadline-dev zlib1g-dev libbz2-dev lib
 
 ```
 $ pyenv install 2.7.13
-$ pyenv install 3.4.6
+$ pyenv install 3.4.7
 $ pyenv install 3.5.3
 $ pyenv install 3.6.2
 ```
